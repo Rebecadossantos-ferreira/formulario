@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!DOCTYPE html>
+<html lang="PT-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Minha Primeira Interação</title>
+    <link rel="stylesheet" href="style.css">
+
+   
+</head>
+<body>
+    <h1>Bem-vindo ao meu site!</h1>
+    <button onclick="mudarTexto ()" >Acessar aqui</button>
+    
+
+   
+
+<button onclick="Mudar cor()">Mudar cor de fundo</button>
+<button onclick="trocarimagem()">Trocar imagem</button>
+<button onclick= "mostrarmensagem()">Mensagem secreta</btutton>
+<img id="foto" src="foto1.jpg" alt=="imagem" width="200"
+ 
+function mudarTexto() {
+    let titulo = document.getElementById("titulo");
+    titulo.innerText = "Você clicou no botão!";
+    titulo.style.color = "purple";
+     function mudaCor() 
+        document.body.style.backgroundColor = "lighthreen"
+     }
+function trocarImagem() { 
+    let.img = document.getElemenByid("foto");
+    img.src = nova.imagem.jpg;
+}
+ function mostrarMensagem() {
+    alert("Você descobriu a mensagem secreta");
+ }
